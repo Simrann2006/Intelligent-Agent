@@ -1,0 +1,15 @@
+name: intelligent-agent
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - requests
+  - pip:
+      - python-dotenv
+      - pydantic
